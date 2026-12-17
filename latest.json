@@ -1,12 +1,12 @@
 {
   "version": "10.4",
-  "build": 4822,
-  "url": "https://fabledflow.com/downloads/Fabled-Flow_v10.4_2026-11-24_b4822.dmg",
-  "sha256": "d82999707549eb9a19ff2300b6f377be23bf9ff1eb18c8c1e41e4d59163e0b70",
-  "notes": "v10.4 BUILD REFRESH (2026-11-24, b4822 — the twenty-third cut — small words are never glued into a word you never use; a name you correct three times is learned, notarized): (1) Small words are never glued into a word you never use. Words said in one breath are joined into one longer word only when that word is yours: your History holds it, or you named it as the right word in a report. \"In broad daylight\" stays \"in broad daylight\"; it is no longer written \"inboard daylight\". On our 3,000-recording check this repair corrects 20 recordings and breaks none. (2) A name you correct by hand three times is learned. This now holds for a short name of three letters, for a name of two words, and for the possessive of a name. The corrections are read in any app, and a correction typed letter by letter is counted once, when you finish it. (3) A spelling you taught is never overwritten by a loose Dictionary match. An entry's exact spoken form still wins; only the near-miss match stands down on a w",
+  "build": 5085,
+  "url": "https://fabledflow.com/downloads/Fabled-Flow_v10.4_2026-12-17_b5085.dmg",
+  "sha256": "1f60b8165c6dc2af34c69a2d327e023415dd9ba37cef9fbc0f109049b79a2f5c",
+  "notes": "v10.4 BUILD REFRESH (2026-12-17, b5085 — the twenty-fourth cut — your own corrections decide which word is written; another voice never gets your learning, notarized): (1) Your word or the engine's word is decided by the word beside it. When the engine hears an everyday word that has the same sound as a word you use, the app counts in your own History which of the two you write beside that neighbouring word, and writes that one. \"Clawed code\" is written \"Claude Code\" for a person whose History says so; for anyone else nothing changes. (2) A correction you make by hand is read as a whole word, at the place the text was pasted. This holds when you correct just before pressing Send, when your correction runs on into the next word, and for the capital letter you typed: the capital you type is written wherever the app writes that word. (3) Two heard words that together sound exactly like one word of yours are written as that word. The sound must match and your History must hold the word; a ",
   "winVersion": "5.6",
   "winUrl": "https://fabledflow.com/downloads/Fabled-Flow-Windows_win-v5.6_2026-12-08.zip",
   "winSha256": "a41b780857770f8825d0b275fd74ee0a231776de279bf43e44233adb67e5a362",
   "winMirrorUrl": "https://github.com/Lume-Apps/FabledFlow/releases/download/win-v5.6/Fabled-Flow-Windows_win-v5.6_2026-12-08.zip",
-  "mirrorUrl": "https://github.com/Lume-Apps/fabled-flow-releases/releases/download/v10.4-b4822/Fabled-Flow_v10.4_2026-11-24_b4822.dmg"
+  "mirrorUrl": "https://github.com/Lume-Apps/fabled-flow-releases/releases/download/v10.4-b5085/Fabled-Flow_v10.4_2026-12-17_b5085.dmg"
 }
